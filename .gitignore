@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.js.map
+
+# Local environment — contains personal FT_DATA_DIR path
+.env
+.env.local
+
+# Bookmark data (stays on your machine, never committed)
+*.jsonl
+*.db
+bookmarks-meta.json
+bookmarks-backfill-state.json
+oauth-token.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
